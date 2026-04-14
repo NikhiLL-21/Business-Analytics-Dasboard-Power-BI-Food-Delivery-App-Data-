@@ -1,4 +1,11 @@
 # Business-Analytics-Dasboard-Power-BI-Food-Delivery-App-Data-
+
+<p align="center">
+  <img src="https://github.com/NikhiLL-21/Business-Analytics-Dasboard-Power-BI-Food-Delivery-App-Data-/blob/main/download.jpg" />
+</p>
+
+
+
 📊 Business Analytics Dashboard – Food Delivery App (Power BI)
 
 This project is a Power BI Business Analytics Dashboard built using a Food Delivery dataset. It provides insights into orders, customers, restaurants, delivery performance, and revenue trends.
